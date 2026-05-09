@@ -27,7 +27,7 @@ Email Me 👉 ✉️ **mdaxad786@gmail.com** For Collaboration/Project or Anythi
 ![](https://github-readme-stats.shion.dev/api?username=mdaxad786-stack&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mdaxad786-stack&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdaxad786-stack&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
+<img src="https://media.giphy.com/media/K5kfQExKk731K/giphy.gif" width="200px" align="right" alt="">
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
