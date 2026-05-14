@@ -11,12 +11,15 @@ Email Me 👉 ✉️ **mdaxad786@gmail.com** For Collaboration/Project or Anythi
 - 📫 **How to reach me:** Collaboration, Tech Support in DevOps, AWS Cloud, CI/CD Pipelines, and Automation.
 - 😄 **Pronouns:** Mohd Azad
 - ⚡ **Fun fact:** I love automating workflows and building scalable cloud solutions. 🚀
+<div align="center">
+<img align='center' src="https://github.com/user-attachments/assets/98c699ba-51ac-4bfa-baf7-d6cb03039140" width="70%"></a> 
+</div>
+  
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=mdaxad786-stack&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohd-azad-7a9806275) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdaxad786@gmail.com) 
 <!-- Snake Game Repo View -->
-
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
