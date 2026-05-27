@@ -12,7 +12,7 @@ Email Me 👉 ✉️ **mdaxad786@gmail.com** For Collaboration/Project or Anythi
 - 😄 **Pronouns:** Mohd Azad
 - ⚡ **Fun fact:** I love automating workflows and building scalable cloud solutions. 🚀
 <div align="center">
-<img align='center' src="https://github.com/user-attachments/assets/98c699ba-51ac-4bfa-baf7-d6cb03039140" width="70%"></a> 
+<img align='center' src="https://github.com/user-attachments/assets/98c699ba-51ac-4bfa-baf7-d6cb03039140" width="70%"></a>
 </div>
   
 ## 🏆 GitHub Trophies
